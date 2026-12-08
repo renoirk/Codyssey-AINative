@@ -1,0 +1,28 @@
+{
+  "type": "object",
+  "properties": {
+    "status": {
+      "type": "string",
+      "enum": [
+        "success",
+        "insufficient_content"
+      ]
+    },
+    "summary_lines": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 3
+    },
+    "failure_reason": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "status",
+    "summary_lines",
+    "failure_reason"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,12 @@
+# 오류 및 이슈 기록
+| ID | 문제 | 수정/조치 | 현재 상태 |
+|---|---|---|---|
+| BUG-001 | Invalid request URL / page ID를 Database ID로 사용 | 실제 inline DB ID 확보 후 조회 | 해결; 두 차례 재실행 |
+| BUG-002 | BundleValidationError: Invalid date in parameter 'start' | 사용자 Created Time 매핑 성공, formatDate 단계 재발, parseDate 단계 저장 성공 | 날짜 유효성 해결(테스트) |
+| BUG-003 | 기본 저장 모듈 시간 누락 | 직접 매핑/parseDate 시간 누락, API PATCH로 ISO 8601 전달 | API 대안 해결; 기본 모듈 내부 원인 미확정; 운영 통합 미실행 |
+| ISS-004 | 타임존 미확인 | 날짜 설정 화면 Asia/Seoul 확인 | 해당 입력란 확인; 예약 설정 미검증 |
+| ISS-006 | 발행 일시/요약모델 명칭 불일치 | 발행일시/요약 모델로 수정 | 반환값에서 확인 |
+| ISS-007 | Notion 빈 데이터 행 | 필요 없는 행인지 확인 후 삭제 안내 | 삭제 여부 미확인 |
+| RSS 본문 | 짧은 발췌문 반환 | 추가 표본 및 충분성 검증 | 미해결 |
+
+AI 안내의 한계: 최초 DB ID와 페이지 ID 구분 및 날짜 입력 형식 안내 불충분. formatDate 제안은 실패했고 parseDate는 시간 보존을 해결하지 못했다. 사용자가 직접 Created Time 매핑으로 초기 오류를 해결했다. 추가 기능이나 팀원 토론 결과는 생성하지 않는다.
