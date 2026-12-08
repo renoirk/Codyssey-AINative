@@ -1,0 +1,73 @@
+{
+  "parent": {
+    "type": "data_source_id",
+    "data_source_id": "YOUR_DATA_SOURCE_ID"
+  },
+  "properties": {
+    "뉴스 제목": {
+      "title": [
+        {
+          "text": {
+            "content": "TEST — CON-T05 API POST 전체 속성 저장"
+          }
+        }
+      ]
+    },
+    "AI 요약문": {
+      "rich_text": [
+        {
+          "text": {
+            "content": "Make에서 Notion으로 전체 속성을 저장하는 테스트입니다.\n발행일시와 복수 카테고리 저장을 검증합니다.\n실제 뉴스가 아닌 테스트용 데이터입니다."
+          }
+        }
+      ]
+    },
+    "원문 링크": {
+      "url": "https://example.com/news/make-test-005"
+    },
+    "발행일시": {
+      "date": {
+        "start": "2026-12-06T20:29:00+09:00"
+      }
+    },
+    "본문 유형": {
+      "select": {
+        "name": "RSS 발췌문"
+      }
+    },
+    "뉴스 출처": {
+      "select": {
+        "name": "AI타임스"
+      }
+    },
+    "원문 언어": {
+      "select": {
+        "name": "한국어"
+      }
+    },
+    "뉴스 카테고리": {
+      "multi_select": [
+        {
+          "name": "생성형 AI"
+        },
+        {
+          "name": "AI 업무자동화"
+        }
+      ]
+    },
+    "요약 모델": {
+      "select": {
+        "name": "gpt-5.4-mini"
+      }
+    },
+    "프롬프트 버전": {
+      "rich_text": [
+        {
+          "text": {
+            "content": "v1.0"
+          }
+        }
+      ]
+    }
+  }
+}
