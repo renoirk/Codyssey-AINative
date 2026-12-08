@@ -6,3 +6,6 @@
 - [프롬프트 v1.0](../prompts/summary-prompt-v1.0.md): 원본 파일명 news-summary-system-prompt-v1.0.md를 구조에 맞게 변경하였다.
 - [이전 DB 설계 v1.0](archive/notion-db-design-v1.0.md) 및 archive의 단계별 기록은 역사적 자료이며 현재 상태와 다를 수 있다.
 - 원본 문서 내부의 과거 파일명 참조는 위 링크로 대체하여 탐색한다.
+
+- [시스템 설계 v1.1 (현재)](system-design-v1.1.md): Q55 반영, Q1~Q54 보존.
+- [GitHub 변경 계획](github-change-plan.md).
