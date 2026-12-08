@@ -1,6 +1,6 @@
 # AI·AX Daily News
 
-> 진행 중 — 2026-12-07 기준. 최종 제출본 또는 운영 완료본이 아니다.
+> 진행 중 — 2026-12-08 기준. 최종 제출본 또는 운영 완료본이 아니다.
 
 ## 1. 프로젝트 개요 및 목표
 Codyssey 뉴스 요약 자동화 팀 미션. 국내외 AI·AX·디지털 전환 관련 뉴스를 수집해 한국어 1~3문장으로 요약하고 Notion에 저장하는 노코드 워크플로우를 구축한다. 대상은 본인과 조원이다.
@@ -36,12 +36,12 @@ flowchart TD
 | Notion DB 11속성/4뷰 | 생성 완료 보고 |
 | 기본 Notion 저장 | 10속성 정상, 발행 시간 누락 |
 | Notion API PATCH 날짜 수정 | 시간 보존 성공 |
-| Notion API POST 전체 저장 | 미실행, Q55 미확정 |
+| Notion API POST 전체 저장 | CON-T05 Pass (고정 데이터), Q55 B 채택 |
 | OpenAI 연결/요약/품질 | 미실행 |
 | 필터/중복/스케줄/오류 알림/통합 | 미실행 |
 
 ## 6. 실행 방법
-현재는 개별 테스트 단계다. 운영 자동화는 실행하지 않는다. 기존 테스트 시나리오는 Scheduling OFF 유지 지시 상태이며 실제 OFF 여부 재확인 필요. 상세 설정은 [워크플로우 설명](워크플로우설명.md) 참조.
+현재는 개별 테스트 단계다. 운영 자동화는 실행하지 않는다. Notion 테스트 시나리오 3개 Scheduling OFF 사용자 확인 완료. 상세 설정은 [워크플로우 설명](워크플로우설명.md) 참조.
 
 ## 7. 작업 과정 요약
 1. Q1~Q54 요구사항 및 설계 확정.
@@ -50,7 +50,7 @@ flowchart TD
 4. 기본 저장 모듈에서 속성명 일치 및 11개 속성 반환 확인.
 5. 날짜 직접 입력/formatDate 실패, 직접 매핑/parseDate는 날짜만 저장.
 6. API PATCH로 기존 테스트 페이지의 발행일시를 수정해 시간 보존 확인.
-7. 다음: Q55 결정 및 필요시 POST 전체 저장 검증, OpenAI 연결.
+7. Q55 B 확정; CON-T05 POST 전체 저장 검증 성공 및 환경 정리 완료. 다음: 7-5 OpenAI 연결.
 
 ## 8. 테스트와 오류
 [테스트 결과](tests/test-results.md) · [오류 기록](tests/bug-log.md) · [완료 기준](tests/acceptance-criteria.md) · [비용](tests/credit-usage.md)
@@ -70,3 +70,10 @@ API 키/토큰/개인 이메일은 공개하지 않는다. Notion 링크는 제�
 - [프롬프트](prompts/summary-prompt-v1.0.md), [JSON Schema](prompts/summary-schema-v1.0.json)
 - tests/: 검증 기록, screenshots/: 중간 증빙, blueprints/: 선택 산출물.
 - [변경 기록](CHANGELOG.md), [제출 체크리스트](docs/submission-checklist.md)
+
+## 2026-12-08 설계 변경
+
+[시스템 설계 v1.1](docs/system-design-v1.1.md) · [CON-T05 계획](tests/con-t05-plan.md). Q55 B안 확정, 실제 POST 검증 Pass. 기존 Q1~Q54 및 프롬프트 유지. 최종 제출용 산출물은 아직 미생성.
+
+## 7-4 최종 검증 (2026-12-08)
+CON-T05 HTTP 200, 11개 속성 및 발행 시간 보존, View 표시 확인. 테스트 데이터 및 빈 행 삭제, 비공개 및 3개 테스트 시나리오 OFF 사용자 확인. 전체 테스트 PATCH+POST 2 credits, POST 자체 1 credit. 누적 27은 사용자 보고. 실제 RSS/AI 동적 저장 및 통합 테스트는 미구현.
