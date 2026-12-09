@@ -7,5 +7,8 @@
 - [이전 DB 설계 v1.0](archive/notion-db-design-v1.0.md) 및 archive의 단계별 기록은 역사적 자료이며 현재 상태와 다를 수 있다.
 - 원본 문서 내부의 과거 파일명 참조는 위 링크로 대체하여 탐색한다.
 
-- [시스템 설계 v1.1 (현재)](system-design-v1.1.md): Q55 반영, Q1~Q54 보존.
+- [시스템 설계 v1.1 (7-4 시점)](system-design-v1.1.md): Q55 반영, Q1~Q54 보존.
 - [GitHub 변경 계획](github-change-plan.md).
+
+
+최신 운영 기준: [v1.4](system-design-v1.4.md), [7-6 계획](stage-7-6-plan.md).

@@ -1,12 +1,12 @@
 # AI·AX Daily News
 
-> 진행 중 — 2026-12-08 기준. 최종 제출본 또는 운영 완료본이 아니다.
+> 진행 중 — 2026-12-09 기준 (7-5 완료). 최종 제출본 또는 운영 완료본이 아니다.
 
 ## 1. 프로젝트 개요 및 목표
 Codyssey 뉴스 요약 자동화 팀 미션. 국내외 AI·AX·디지털 전환 관련 뉴스를 수집해 한국어 1~3문장으로 요약하고 Notion에 저장하는 노코드 워크플로우를 구축한다. 대상은 본인과 조원이다.
 
 ## 2. 사용 도구 및 운영 계획
-Make Free, RSS, OpenAI API, Notion Free, Gmail 오류 알림. 매일 08:00 Asia/Seoul, 신규 기사 최대 1건, 정상 기사당 요약 호출 1회(복구 가능 오류 재시도 최대 2회 제외). 모델 예정: `gpt-5.4-mini` (호출 미검증). API $5 선불 및 자동충전 OFF 계획은 실제 결제 상태 미검증.
+Make Free, RSS, OpenAI API, Notion Free, Gmail 오류 알림. 매일 08:00 Asia/Seoul, 신규 기사 최대 1건, 정상 기사당 요약 호출 1회(복구 가능 오류 재시도 최대 2회 제외). 모델: `gpt-5.4-mini` 호출 검증 완료. 현재 잔액 $1.32, 자동충전 OFF 확인.
 
 ## 3. 워크플로우 구조 (설계)
 ```mermaid
@@ -37,11 +37,11 @@ flowchart TD
 | 기본 Notion 저장 | 10속성 정상, 발행 시간 누락 |
 | Notion API PATCH 날짜 수정 | 시간 보존 성공 |
 | Notion API POST 전체 저장 | CON-T05 Pass (고정 데이터), Q55 B 채택 |
-| OpenAI 연결/요약/품질 | 미실행 |
+| OpenAI 연결/요약/품질 | 7-5 완료, Few-shot v1.0 채택 |
 | 필터/중복/스케줄/오류 알림/통합 | 미실행 |
 
 ## 6. 실행 방법
-현재는 개별 테스트 단계다. 운영 자동화는 실행하지 않는다. Notion 테스트 시나리오 3개 Scheduling OFF 사용자 확인 완료. 상세 설정은 [워크플로우 설명](워크플로우설명.md) 참조.
+개별 연결/품질 검증 완료, 통합 구현 단계 진입. 운영 자동화는 실행하지 않는다. Notion 테스트 시나리오 3개 및 OpenAI 테스트 Scheduling OFF 사용자 확인 완료. 상세 설정은 [워크플로우 설명](워크플로우설명.md) 참조.
 
 ## 7. 작업 과정 요약
 1. Q1~Q54 요구사항 및 설계 확정.
@@ -50,7 +50,8 @@ flowchart TD
 4. 기본 저장 모듈에서 속성명 일치 및 11개 속성 반환 확인.
 5. 날짜 직접 입력/formatDate 실패, 직접 매핑/parseDate는 날짜만 저장.
 6. API PATCH로 기존 테스트 페이지의 발행일시를 수정해 시간 보존 확인.
-7. Q55 B 확정; CON-T05 POST 전체 저장 검증 성공 및 환경 정리 완료. 다음: 7-5 OpenAI 연결.
+7. Q55 B 확정; CON-T05 POST 전체 저장 검증 성공 및 환경 정리 완료.
+8. 7-5 OpenAI 모델 호출 및 Strict JSON 검증, Q56~58 Zero-shot 개선/반복, Q59 Few-shot 최소 비교(4/4 Pass), Q60 채택 및 환경 정리 완료. 다음: 7-6 RSS 통합 및 필터링.
 
 ## 8. 테스트와 오류
 [테스트 결과](tests/test-results.md) · [오류 기록](tests/bug-log.md) · [완료 기준](tests/acceptance-criteria.md) · [비용](tests/credit-usage.md)
@@ -63,11 +64,11 @@ flowchart TD
 - [코랩세션리포트](코랩세션리포트.md): 사전 과제 초안, 실제 팀 토론 미실시.
 
 ## 10. 보안 및 한계
-API 키/토큰/개인 이메일은 공개하지 않는다. Notion 링크는 제출 전 보기 권한을 확인한다. 발췌문 허용이 평가상 전문 요구에 부합하는지 확인 필요. API 모델 및 비용, 전체 동작 미검증. 이 저장소는 문서 패키지이며 실행 가능한 완성 자동화가 아니다.
+API 키/토큰/개인 이메일은 공개하지 않는다. Notion 링크는 제출 전 보기 권한을 확인한다. 발췌문 허용이 평가상 전문 요구에 부합하는지 확인 필요. API 모델 호출·단위 요약 품질 및 토큰 기반 비용 확인 완료. 실제 전체 동작 및 운영 크레딧 미검증. 이 저장소는 문서 패키지이며 실행 가능한 완성 자동화가 아니다.
 
 ## 11. 문서 구조
 - [설계 문서](docs/README.md), [구현 계획](docs/implementation-plan.md), [의사결정](docs/decision-log.md)
-- [프롬프트](prompts/summary-prompt-v1.0.md), [JSON Schema](prompts/summary-schema-v1.0.json)
+- [운영 프롬프트 Few-shot v1.0](prompts/summary-prompt-fewshot-v1.0.md), [운영 Instructions 텍스트](prompts/production-instructions.txt), [초기 프롬프트 원본](prompts/summary-prompt-v1.0.md), [JSON Schema](prompts/summary-schema-v1.0.json)
 - tests/: 검증 기록, screenshots/: 중간 증빙, blueprints/: 선택 산출물.
 - [변경 기록](CHANGELOG.md), [제출 체크리스트](docs/submission-checklist.md)
 
@@ -77,3 +78,7 @@ API 키/토큰/개인 이메일은 공개하지 않는다. Notion 링크는 제�
 
 ## 7-4 최종 검증 (2026-12-08)
 CON-T05 HTTP 200, 11개 속성 및 발행 시간 보존, View 표시 확인. 테스트 데이터 및 빈 행 삭제, 비공개 및 3개 테스트 시나리오 OFF 사용자 확인. 전체 테스트 PATCH+POST 2 credits, POST 자체 1 credit. 누적 27은 사용자 보고. 실제 RSS/AI 동적 저장 및 통합 테스트는 미구현.
+
+
+## 2026-12-09 최신 상태 — Q60 / 7-5 완료
+이전 상태 표기는 당시 이력이다. 7-5 OpenAI 연결, 모델 호출, Strict JSON, Few-shot 4/4 Pass; 초기 운영 프롬프트 Few-shot v1.0 채택. ISS-009~011 단위 테스트 종료. API 잔액 $1.32, 자동충전 OFF, Make 48/1000 사용(952 잔여). 테스트 시나리오 OFF 및 Zero-shot 원본 보존 사용자 확인. 실제 전체 자동화는 미구현. 7-6 RSS 통합/필터, 7-7 중복/선택, 7-8 요약 통합, 7-9 저장 통합, 7-10 오류/알림, 7-11 예약, 7-12 E2E 대기. 빈 본문/원문 참조 안내 회귀는 통합 테스트로 이관. 최종 Notion 공유 링크·실제 최종 시나리오/저장 스크린샷·Blueprint·팀 토론 결과 미확보. 최신 설계: docs/system-design-v1.4.md; 7-6 계획: docs/stage-7-6-plan.md.
