@@ -1,0 +1,56 @@
+{
+  "source": "사용자 제출 회귀 기록; Python 정규식으로 유효 4건 결과 추가 확인 (Make 실행 아님)",
+  "cases": [
+    {
+      "id": "REG-01",
+      "bundle": 11,
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "description": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+      "v1_0": false,
+      "v1_1": false,
+      "expected": false,
+      "result": "Pass"
+    },
+    {
+      "id": "REG-02",
+      "bundle": 14,
+      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "description": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+      "v1_0": false,
+      "v1_1": false,
+      "expected": false,
+      "result": "Pass"
+    },
+    {
+      "id": "REG-03",
+      "bundle": 18,
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "description": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+      "v1_0": false,
+      "v1_1": false,
+      "expected": false,
+      "result": "Pass"
+    },
+    {
+      "id": "REG-04",
+      "bundle": 19,
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "description": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+      "v1_0": false,
+      "v1_1": false,
+      "expected": true,
+      "result": "Fail",
+      "note": "REG-03 중복 입력, R01으로 재검증"
+    },
+    {
+      "id": "REG-04-R01",
+      "bundle": 19,
+      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+      "description": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+      "v1_0": false,
+      "v1_1": true,
+      "expected": true,
+      "result": "Pass"
+    }
+  ]
+}
