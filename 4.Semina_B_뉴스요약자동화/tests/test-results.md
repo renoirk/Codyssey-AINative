@@ -1,4 +1,4 @@
-# 실제 테스트 결과 — 2026-12-08 현재
+# 실제 테스트 결과 — 2026-12-09, 7-5 완료
 근거: 사용자 실행 보고 및 대화에 제공된 Make Output/Notion 캡처. 외부 서비스 직접 재실행 없음.
 
 | ID | 기대 | 실제 | 판정 |
@@ -55,3 +55,34 @@ CON-T05 실제 결과는 아래 참조. 계획: [con-t05-plan.md](con-t05-plan.m
 - 7-4 Pass. 실제 RSS/AI 동적 매핑, 중복 방지 및 전체 운영 검증은 미실행.
 
 증빙: [HTTP 200](../screenshots/02-notion/CON-T05-api-post-status-200.png), [실행](../screenshots/02-notion/CON-T05-api-post-execution.png), [크레딧 및 구조](../screenshots/02-notion/CON-T05-scenario-structure.png), [Notion 저장](../screenshots/02-notion/CON-T05-api-post-notion-success.png). 식별정보 마스킹본.
+
+
+## 7-5 API 및 프롬프트 검증 (2026-12-08~09)
+API-T01 잔액/자동충전/키/Org 사용자 확인; API-T02 연결 및 테스트 시나리오 OFF 사용자 확인. API-T03 정상 응답 “OpenAI API 연결 성공”; API-T04 JSON 문자열 정상; API-T05 Result Collection 및 Strict 구조 검증. Q34 품질과 형식 검증은 별도 판정.
+
+| 테스트 | Input | Output | 판정/관찰 |
+|---|---:|---:|---|
+| API-T03 | 31 | 9 | Pass |
+| API-T04 | 925 | 143 | Pass: 기본 호출/형식 |
+| API-T05 | 979 | 149 | Pass: Strict 구조; 품질 88 Fail 기록 별도 |
+| API-T06-01-R01 | 1104 | 157 | Pass 100 |
+| API-T06-02 | 1152 | 166 | 잠정 Pass; 최종 점수 미확정 |
+| API-T06-03 | 1091 | 194 | 잠정 Pass; 최종 점수 미확정 |
+| API-T06-04 | 1033 | 102 | Pass 100 |
+| API-T06-05 | 1145 | 192 | Pass 100 |
+| API-T07-01 | 939 | 50 | Pass 부족 판단 |
+| API-T07-02 | 970 | 59 | Pass 부족 판단 |
+| API-T07-03 | 959 | 49 | Fail 정보 부족 오판 |
+| API-T07-03-R01 | 1175 | 69 | Pass |
+| API-T06-04-R01 | 1249 | 102 | Pass 100 |
+| API-T06-01-R02 | 미확인 | 미확인 | Fail 92 |
+| API-T06-01-R03 | 1320 | 150 | Fail 92 |
+| API-T06-01-R04 | 1320 | 154 | Pass 100 |
+| FS-T01 | 1917 | 151 | Pass 100 |
+| FS-T02 | 1917 | 152 | Pass 100 |
+| FS-T03 | 1772 | 65 | Pass 예외 |
+| FS-T04 | 1846 | 105 | Pass 100 |
+
+API-T06-01 최초 품질 평가 88점 Fail(별도 추가 호출로 합산하지 않음; API-T05 결과 평가 이력). T06-02·03은 과거 평가에서 잠정 합격, 최종 점수 미확정으로 기록되었음. 사용자는 Raw Result 전체 확인을 보고했으나 전체 원문/최종 수치 평가 기록 미확보이므로 임의 점수 기입하지 않음. T06-05는 과거 100점 Pass 기록을 복원. T07-01=939/50, T07-02=970/59는 이전 실측 비용 기록에서 매칭 확인. 사용자 추가 검증 확인에 따라 실행 사실 및 모델/설정 일치 기록. R02 Usage 미확인. API-T08 실제 잔액 $1.32, 자동충전 OFF, Make 48/1000 사용. 10/10 사용자 확인.
+
+FS-T01 전문/Strict/Tool Usage 0 확인; FS-T02~04 모델·Strict·Usage 확인, 도구 상세 미확인. FS-T03 failure_reason의 ‘예고’ 표현은 원문 ‘발표됨’보다 다소 부정확하나 부족 판단 Pass. 정상 기사 3건 Q34 100점, 예외 1건 Pass 별도 평가. 최종 4/4 합격.

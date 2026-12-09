@@ -1,0 +1,19 @@
+다음 뉴스 기사를 시스템 요약 규칙에 따라 처리해 줘.
+
+[기사 정보]
+
+기사 제목: A new development in artificial intelligence
+
+원문 언어: 영어
+
+본문 유형: RSS 발췌문
+
+기사 내용:
+
+A new development in artificial intelligence has been announced.
+
+More information and further details will be available soon.
+
+[요청]
+
+제공된 기사 내용만을 근거로 한국어 요약 결과를 지정된 JSON 형식으로 반환해 줘.
