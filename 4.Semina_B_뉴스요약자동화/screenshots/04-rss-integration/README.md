@@ -1,0 +1,44 @@
+# 7-6 증빙 인덱스
+원본은 사용자 제공 캡처. Run ID 표시 영역 마스킹, 이미지 메타데이터 제외. 개인 이름이 반복 표시되는 History 목록은 제외. 대시보드 920은 사용자 보고로 기록(별도 원본 캡처 미확보).
+
+- [T01-date-error](7-6-T01-date-error.webp) — 캡처 2.31.20
+- [T01-date-corrected](7-6-T01-date-corrected.webp) — 캡처 2.35.26
+- [T01-rss-fields](7-6-T01-rss-fields.webp) — 캡처 2.39.33
+- [T01-rss-10-bundles](7-6-T01-rss-10-bundles.webp) — 캡처 2.39.46
+- [T01-bundle10](7-6-T01-bundle10.webp) — 캡처 2.43.14
+- [T01-aggregator-warning](7-6-T01-aggregator-warning.webp) — 캡처 2.49.45
+- [T02-A-empty-aggregation-setting](7-6-T02-A-empty-aggregation-setting.webp) — 캡처 3.17.00
+- [T02-A-aggregator-settings](7-6-T02-A-aggregator-settings.webp) — 캡처 3.18.58
+- [T02-A-techcrunch-settings](7-6-T02-A-techcrunch-settings.webp) — 캡처 3.21.52
+- [T02-A-merge-setting](7-6-T02-A-merge-setting.webp) — 캡처 3.36.41
+- [T02-A-first-aggregator-fields](7-6-T02-A-first-aggregator-fields.webp) — 캡처 3.39.05
+- [T02-A-first-aggregator-10](7-6-T02-A-first-aggregator-10.webp) — 캡처 3.39.19
+- [T02-A-techcrunch-fields](7-6-T02-A-techcrunch-fields.webp) — 캡처 3.42.18
+- [T02-A-techcrunch-10](7-6-T02-A-techcrunch-10.webp) — 캡처 3.42.34
+- [T02-A-second-aggregator](7-6-T02-A-second-aggregator.webp) — 캡처 3.45.07
+- [T02-A-merged-fields](7-6-T02-A-merged-fields.webp) — 캡처 3.46.20
+- [T02-A-merged-20](7-6-T02-A-merged-20.webp) — 캡처 3.46.35
+- [T02-A-history](7-6-T02-A-history.webp) — 캡처 3.50.11
+- [T02-B-iterator-warning](7-6-T02-B-iterator-warning.webp) — 캡처 3.59.09
+- [T02-B-fields-before-run](7-6-T02-B-fields-before-run.webp) — 캡처 4.01.13
+- [T02-B-aggregator-warning](7-6-T02-B-aggregator-warning.webp) — 캡처 4.09.25
+- [T02-C-filter-settings-01](7-6-T02-C-filter-settings-01.webp) — 캡처 4.23.47
+- [T02-C-filter-settings-02](7-6-T02-C-filter-settings-02.webp) — 캡처 4.24.10
+- [T02-C-filter-settings-03](7-6-T02-C-filter-settings-03.webp) — 캡처 4.24.26
+- [T02-C-iterator-fields](7-6-T02-C-iterator-fields.webp) — 캡처 4.28.08
+- [T02-C-iterator-bundles-01](7-6-T02-C-iterator-bundles-01.webp) — 캡처 4.28.42
+- [T02-C-iterator-bundles-02](7-6-T02-C-iterator-bundles-02.webp) — 캡처 4.28.51
+- [T02-C-filter-inspector-01](7-6-T02-C-filter-inspector-01.webp) — 캡처 4.45.41
+- [T02-C-filter-inspector-02](7-6-T02-C-filter-inspector-02.webp) — 캡처 4.46.07
+- [T02-C-filter-inspector-03](7-6-T02-C-filter-inspector-03.webp) — 캡처 4.46.25
+- [T02-C-final-aggregator-16](7-6-T02-C-final-aggregator-16.webp) — 캡처 4.51.24
+- [T02-C-final-aggregator-fields](7-6-T02-C-final-aggregator-fields.webp) — 캡처 4.52.14
+- [T02-C-history](7-6-T02-C-history.webp) — 캡처 4.57.53
+- [T02-B-history](7-6-T02-B-history.webp) — 캡처 5.04.28
+- [T02-E-filter-inspector-01](7-6-T02-E-filter-inspector-01.webp) — 캡처 5.30.10
+- [T02-E-filter-inspector-02](7-6-T02-E-filter-inspector-02.webp) — 캡처 5.30.37
+- [T02-E-filter-inspector-03](7-6-T02-E-filter-inspector-03.webp) — 캡처 5.30.55
+- [T02-E-final-aggregator-17](7-6-T02-E-final-aggregator-17.webp) — 캡처 5.31.46
+- [T02-E-final-aggregator-fields](7-6-T02-E-final-aggregator-fields.webp) — 캡처 5.32.06
+- [T02-E-history](7-6-T02-E-history.webp) — 캡처 5.32.30
+- [T02-E-ISS-012-bundle19-resolution](7-6-T02-E-ISS-012-bundle19-resolution.webp) — 캡처 5.35.43
