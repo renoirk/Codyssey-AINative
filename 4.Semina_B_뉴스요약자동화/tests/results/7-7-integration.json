@@ -1,0 +1,28 @@
+{
+  "normal": {
+    "started": "2026-12-09T18:59:34+09:00",
+    "candidates": 17,
+    "unsaved": 16,
+    "selected": 1,
+    "operations": 13,
+    "credits": 13,
+    "seconds": 2,
+    "KB": 217.5,
+    "status": "Pass"
+  },
+  "EX-04": {
+    "started": "2026-12-10T00:54:42+09:00",
+    "candidates": 18,
+    "unsaved": 0,
+    "selected": 0,
+    "operations": 13,
+    "credits": 13,
+    "seconds": 2,
+    "KB": 198.1,
+    "status": "Pass",
+    "scope": "temporary filter zero output"
+  },
+  "remaining_credits_user_report": 874,
+  "restoration_user_report": "10/10",
+  "approval_user_report": "11/11"
+}

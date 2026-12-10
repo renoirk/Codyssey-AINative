@@ -1,0 +1,24 @@
+# 증빙 인덱스
+실제 사용자 스크린샷의 사본. 공개 기사 URL은 유지. 실행 ID 및 요청 ID 마스킹 대상. 개인 Notion 페이지 ID/URL이 포함된 화면은 제외. 복구/잔여 크레딧은 사용자 보고이며 별도 화면 미확보. 이전 증빙은 기존 저장소 유지.
+- EX04-aggregator-setting.png
+- EX04-temp-filter.png
+- EX04-filter-01.png
+- EX04-filter-02.png
+- EX04-filter-03.png
+- EX04-empty-array.png
+- EX04-selected-empty.png
+- EX04-history.png
+- T01-response.png
+- T01-history.png
+- existing-urls-empty.png
+- existing-urls-history.png
+- iterator-schema-before-run.png
+- normal-existing-url.png
+- normal-unique-17.png
+- normal-filter-01.png
+- normal-filter-02.png
+- normal-filter-03.png
+- normal-unsaved-16.png
+- normal-unsaved-fields.png
+- normal-selected-news.png
+- normal-history.png
