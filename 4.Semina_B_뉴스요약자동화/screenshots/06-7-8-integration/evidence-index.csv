@@ -1,0 +1,73 @@
+﻿sequence,archive_path,description,sha256,mask_applied
+1,evidence/01-setup/001.webp,Router 18 구성,f8b7cae423c33f436daa28e1da8e42d528ad273d0751dd0e28be898b43e978dd,no
+2,evidence/01-setup/002.webp,설정 안내 참고 화면 (실제 실행 증빙 아님),f44519afe3b78cd8a6347042c2503c9a742f4ab1138644cfad000659d8fd18a8,no
+3,evidence/01-setup/003.webp,OpenAI 설정 1,fa704751c5270d6923d87c54dd4dae925d599ac8695fbeeda5f2cc031d372c7d,yes
+4,evidence/01-setup/004.webp,OpenAI 설정 2,308445d471430179e56661f308f86fbacfd2251e68448cd53ef8d6c68e9b05bd,no
+5,evidence/01-setup/005.webp,OpenAI 설정 3,8ffd6a9cfceeea8be879a9f9937358d8a4bb6cbb0cd1e74a4efb5011c6deb298,no
+6,evidence/01-setup/006.webp,OpenAI 설정 4,6e810524947133bd57a154ecf3ed98f74af9bc5fa06c743afa71dc9213f4537c,no
+7,evidence/01-setup/007.webp,OpenAI 설정 5,b677b2b6ebccf994fcee289c8b306159efdb82297b9dbb4c9f89d3774fda737e,no
+8,evidence/01-setup/008.webp,OpenAI 22 매핑 패널,bb7446017be806c0658c3c6310d8c04247186372b2dc05b6ac0e62c12e20a114,no
+9,evidence/02-INT-T01-failure-and-fix/009.webp,최초 실행 전체 화면 A,9bbb4dc415d507bf8f805063d81a10dd4edb2f28c1547ee21cb21b4274a1b3b0,yes
+10,evidence/02-INT-T01-failure-and-fix/010.webp,최초 실행 전체 화면 B,9bbb4dc415d507bf8f805063d81a10dd4edb2f28c1547ee21cb21b4274a1b3b0,yes
+11,evidence/02-INT-T01-failure-and-fix/011.webp,선정 기사 Tools 13,3fb22bdc1849eb421a7fad32800922fb683bde5e981382a49d91b69b8bb55e02,no
+12,evidence/02-INT-T01-failure-and-fix/012.webp,Tools 19 입력,5c189ba347d23f607725026b298058f33c127630f8d576288d7ad71811fb6140,no
+13,evidence/02-INT-T01-failure-and-fix/013.webp,최초 실행 중복 Fallback 경로,b1f69a3b1505139c5b3f1a9ef2be0a3bebd10f1dc58428fe93f04a08d733be1c,no
+14,evidence/02-INT-T01-failure-and-fix/014.webp,OpenAI 결과 및 Raw Result,d36d7c6cf88369fe423e33ac857ab81d1c381fb7c933da5d6288ce0898ab4fe6,yes
+15,evidence/02-INT-T01-failure-and-fix/015.webp,OpenAI 응답 상태 및 설정,0765d9e7e5d2596c36fba7449d21a3222719e86a68c1f3fcdf81068e46655c82,no
+16,evidence/02-INT-T01-failure-and-fix/016.webp,OpenAI 응답 상태 추가 화면,8d66f1a68c9db52c277488f59340d86c07812f1d5aaabfa3e79fa89a1ad71e1f,no
+17,evidence/02-INT-T01-failure-and-fix/017.webp,OpenAI 모델 및 Output,f0fa4bdcf4508796c350f7c9f3f685cd20b82f9bce6da8fe74fcb5af01e632ef,yes
+18,evidence/02-INT-T01-failure-and-fix/018.webp,OpenAI Usage 2046 tokens,52d08c46a706eedf71dcb0d5e9686ec53e2133ecbbb1aeb532475280413a7202,no
+19,evidence/02-INT-T01-failure-and-fix/019.webp,Tools 24 정상 요약 로그,dfe61d83bdd0d7500ebd2bcd929d1e7d31ffb4279c75db0b925e3f00c02f884b,no
+20,evidence/02-INT-T01-failure-and-fix/020.webp,Route C Fallback 수정 전,8a13dbca9ce28a5f20e2371dba7db45af02d89a9011bd53202b4ef1947171f87,no
+21,evidence/02-INT-T01-failure-and-fix/021.webp,Route F Fallback 수정 전,dc284212aaae557786b394d0bd3b721d983da2e20edb6c646dcd07b36bc33a06,no
+22,evidence/02-INT-T01-failure-and-fix/022.webp,Route C Fallback 수정 후,eabe921d4de6cace139c475cf7c01f814dfe48806ce5383539988ec8175c6fb0,no
+23,evidence/02-INT-T01-failure-and-fix/023.webp,Route F Fallback 수정 후,6ff6234e91a4cc1b7909622f2bd5093e1cb58c036d264eb89a46f97787afe530,no
+24,evidence/03-INT-T01-R01/024.webp,R01 전체 실행 화면,4e8666950a86258de6031d9e8a1a58071a84f125dae41f22868318d981fb8c25,yes
+25,evidence/03-INT-T01-R01/025.webp,R01 OpenAI Result,1844bc34f3692bc146c79ccbc5bdb734e750fb0e58e7b1d4568dd5618e73a5ad,yes
+26,evidence/03-INT-T01-R01/026.webp,R01 Usage 2052 tokens,a7bcc68dbd0520935005b4956dcd4d4e4ae5fb3b630bf150d251e405e259361f,no
+27,evidence/03-INT-T01-R01/027.webp,R01 Tools 24 로그,50a102605ee9325b047eecafc4bd2f7a1aa918093fce726ba908263998df839d,no
+28,evidence/03-INT-T01-R01/028.webp,잔여 836 credits,e16693617b5727fad4856099b5d28224970c22744e67f6942e542153766b385c,yes
+29,evidence/03-INT-T01-R01/029.webp,R01 History 16 credits,8c2d6016605b937b062f878865b67cc5ca777a6dd9c13998a13facc9945de493,yes
+30,evidence/03-INT-T01-R01/030.webp,R01 Tools 19 입력,a275a18765257a1ffe585e2ecc4a3a34c83274c79c54c5dfdd7491649df5c594,no
+31,evidence/04-INT-T02-and-ISS-018/031.webp,기존 Unsaved News Filter,93646ac4faffa749ad4751f1502059abbf67f32b90459d2d3198b48fce351b14,no
+32,evidence/04-INT-T02-and-ISS-018/032.webp,임시 모순 AND 조건 추가,420a1ed4e20fe644e109db2aed82c7cfc2fb127ffb68dae9c5721fccbef572c9,no
+33,evidence/04-INT-T02-and-ISS-018/033.webp,T02 전체 실행 화면,edf5b3255b4cc0fe0973b0741e3d53b20995ca42f43eb1f99e2265d5798c72f8,yes
+34,evidence/04-INT-T02-and-ISS-018/034.webp,T02 Tools 20 로그,188c4b169629a5d8ed4e6cfec8a56b73ce997f1afea51b8f42d522720e437f71,no
+35,evidence/04-INT-T02-and-ISS-018/035.webp,T02 Aggregator 빈 배열,a96899c5ad05d2f630c86d619cd85e835434ad9438c21cee22b5291bdb9621a1,no
+36,evidence/04-INT-T02-and-ISS-018/036.webp,T02 selected_news 빈 배열,57f45317c4770d82accbf0019e8a9ce4754fb67e01f3d40027482e40dc9efa33,no
+37,evidence/04-INT-T02-and-ISS-018/037.webp,T02 History 14 credits,997828bd50bb31ff3ea1aac6c00b6550e2b956d0fcaa85e2080ecb59fa200033,yes
+38,evidence/04-INT-T02-and-ISS-018/038.webp,잔여 808 및 Active 2/2,36ae47b8bc6238773b5806abf2e3dd510ece8714cb48f61ae1a6156a7258b2a7,yes
+39,evidence/04-INT-T02-and-ISS-018/039.webp,Unsaved News Filter 원상 복구,5b4d8cfd9ced9e48b77f6e0ef2c0740b1323cff4f02362cfccd781208e63a331,no
+40,evidence/04-INT-T02-and-ISS-018/040.webp,활성 시나리오 목록 ISS-018,cd4725b2a131af0ffe148fecd49deb42a6e484994c79b6c2ef758716fa96d69b,yes
+41,evidence/05-INT-T03-input/041.webp,Tools 19 운영 설정 백업 1,dc1f75cd91443b65c153128b8180041f8a46ea7753bcaa0a526e8d3db309d687,no
+42,evidence/05-INT-T03-input/042.webp,Tools 19 운영 설정 백업 2,b61e0e5522c58a84c4c48b0df49434febaf9eb3255c0f4f69dc47a3c38e59f8a,no
+43,evidence/05-INT-T03-input/043.webp,Tools 19 운영 설정 백업 3,079141927e5061af9f918ff9834a5f66797ab45373c7995a0c03477e943ef7e5,no
+44,evidence/05-INT-T03-input/044.webp,T03 임시 입력 1,a56cf968061b0c35481a804d478d40a7e5c3860c69e09942741487813ef933b0,no
+45,evidence/05-INT-T03-input/045.webp,T03 임시 입력 2,826730442edd4d4017a9ce58210d4866ea29adbad1e80399f909a912380ef44c,no
+46,evidence/05-INT-T03-input/046.webp,T03 임시 입력 3,f63ebce258ba2cbc6632b766263eddb32628147b6c3674f70479b95c54be131d,no
+47,evidence/06-INT-T03-failure-and-ISS-019/047.webp,T03 최초 실행 전체 화면,068693d5e85a9b486448164db7c4a2c1b550a91f6165451d724629433d0857f6,yes
+48,evidence/06-INT-T03-failure-and-ISS-019/048.webp,T03 Tools 19 입력,a81ef6410ea873ab9b0520a5e7134b6557bcab6a34156ce3dc5563c9f77a8398,no
+49,evidence/06-INT-T03-failure-and-ISS-019/049.webp,T03 OpenAI Result,13a12e321cc0bbcfdebd7f1e7f7fab8984f8b129e7d284ee438dc8c759083bc8,yes
+50,evidence/06-INT-T03-failure-and-ISS-019/050.webp,T03 OpenAI 상태 및 모델,26bdcff62e036076216493cfac5559518755caf1046c12c047c1836ef115b74a,no
+51,evidence/06-INT-T03-failure-and-ISS-019/051.webp,T03 Usage 1831 tokens,c6c15ab87180a1b968ddbe34623015c8ed979be49a9f276ae99dfe724330e866,no
+52,evidence/06-INT-T03-failure-and-ISS-019/052.webp,T03 History 16 credits,a8d8620930bc79e07ad486783a77b2a893c9508c0793e729f27e3e53beb54ce8,yes
+53,evidence/06-INT-T03-failure-and-ISS-019/053.webp,잔여 776 credits,f035df8708d418211684412428950fb503b04caf469094471c512933531d9fea,yes
+54,evidence/06-INT-T03-failure-and-ISS-019/054.webp,E4 최초 실패 inspector,12d3a311215a6fdb3bf6fdca8e0989a3299e20ccf842cf3b04c45f440fc8b8e9,no
+55,evidence/06-INT-T03-failure-and-ISS-019/055.webp,Route E 수정 설정 1,9b3b43571b913458c4a756d269e885f3a30e1b5f253a8290cf46930fbf22d21b,no
+56,evidence/06-INT-T03-failure-and-ISS-019/056.webp,Route E 수정 설정 2,8c0203cfe33b3ff9e29236641552362cc87bc236c51172b0c5ca0fc246ffe571,no
+57,evidence/06-INT-T03-failure-and-ISS-019/057.webp,Tools 26 최초 실패 로그,1c99ad147f91af109ddf52ff6ab9b34f029b2185ac4ac8ea4df8b1607095c7a5,no
+58,evidence/06-INT-T03-failure-and-ISS-019/058.webp,재시험 직전 잔여 776,d0ff9dc42ac642abdffe669ea8b915d6b538429d7e3327f4c976be2bfcbd8d30,yes
+59,evidence/07-INT-T03-R01/059.webp,T03-R01 전체 실행 EVD-838,c8a585af43c2528121afa53c63930b9e06bfa78c11c5fe06dbeadd530d4a57ea,yes
+60,evidence/07-INT-T03-R01/060.webp,T03-R01 Tools 19 EVD-839,19f4642da0e2e0a479413b93d60978e643dad486566102b850ece206306b5a04,no
+61,evidence/07-INT-T03-R01/061.webp,T03-R01 OpenAI Result EVD-840,96cc6c7b8ecc7f5379364ff2d62daa1334e68238befbcc318ce3544efa969bef,yes
+62,evidence/07-INT-T03-R01/062.webp,T03-R01 모델 및 상태 EVD-840 보조,6ab9ece98fcf85a83fa0058ceebdfeaeaa718a7723cee9f1bd1e05694da80bc0,no
+63,evidence/07-INT-T03-R01/063.webp,T03-R01 Usage 접힘 (보조),40f1310248e4a0247be87a62fc00b44d1ce7942ed1863e189e6a10d3b1acbf2a,no
+64,evidence/07-INT-T03-R01/064.webp,T03-R01 Tools 25 EVD-843,01288ad71453071186cedf598675ecfb42b57850fcec0c9fd784dbf7d6d75f51,no
+65,evidence/07-INT-T03-R01/065.webp,T03-R01 History EVD-844,6a6345f2e24de43e2b0852135b03903c7e12469aa15b318c9459d3e80ab67cc2,yes
+66,evidence/07-INT-T03-R01/066.webp,T03-R01 잔여 760 EVD-845,80ad5239195ff6c08ad7935acd25da937223f9a199e5eb767d57b1f32480322c,yes
+67,evidence/07-INT-T03-R01/067.webp,T03-R01 Usage EVD-841,51e9721326f20ac1d5cb717632049b2faf27004bc5cb26d0ae57dcd7839b96ee,no
+68,evidence/07-INT-T03-R01/068.webp,T03-R01 Tools 19 추가 EVD-839,5b6fbd4370eae1c941ce2acd3df6e09338ec68cf0fc0b9b02d58eb6e6f3961e2,no
+69,evidence/07-INT-T03-R01/069.webp,T03-R01 Filter inspector EVD-842,ce2a684cb18889b8a36be4a9a27b5d4675d9911c5941083aa8267738d4b70126,no
+70,evidence/08-restore/070.webp,운영 복원 EVD-837 1,3a23507c5840c7a4ad1bc59af11d52660bf3823f96b20cfcbb101a9028ce263a,no
+71,evidence/08-restore/071.webp,운영 복원 EVD-837 2,645697defb38fa82e7fb2b885f95214d99207c338540c6bfc05dca0c24ea93c4,no
+72,evidence/08-restore/072.webp,운영 복원 EVD-837 3,13d200e666ae2761324a0210c276d763a9fa2fc1f8a1cf7f67af07a3de87644a,no

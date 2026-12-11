@@ -1,4 +1,21 @@
 # 실제 테스트 결과 — 2026-12-09, 7-5 완료
+
+## 7-8 통합 및 12월 11일 후속 확인
+
+| 실행 | 결과 | 확인한 동작 |
+|---|---|---|
+| INT-T01 | FAIL | 정상 A/D와 Fallback C/F가 함께 실행 |
+| INT-T01-R01 | PASS | Fallback 설정 수정 후 정상 A→D, 16 credits |
+| INT-T02 | PASS | 강제 선정 0건에서 B 경로, AI 0회, 14 credits |
+| INT-T03 | FAIL | E4 연산자 오류로 정보 부족 응답이 F로 이동, 16 credits |
+| INT-T03-R01 | PASS | E4 조건 개선 후 E 단독 분기, 16 credits, 1,823 tokens |
+| 2026-12-11 예약 실행 | PASS | 운영본 Make Schedule Success 및 Notion 저장 행 확인 |
+| 간소화 복제본 실행 | 범위 내 확인 | 페이지 경계 차단, 신규·기저장 혼합, 기저장만, HTTP 400 확인 |
+
+[7-8 검증 상세](../docs/verification-7-8.md) · [예약 실행·복제본 테스트 상세](../docs/final-verification.md)
+
+---
+
 근거: 사용자 실행 보고 및 대화에 제공된 Make Output/Notion 캡처. 외부 서비스 직접 재실행 없음.
 
 | ID | 기대 | 실제 | 판정 |
