@@ -1,4 +1,7 @@
-## 2026-12-10 최신 상태 — Q62 / 7-7 조건부 완료
+# 시스템 설계 v1.6 — 7-7 조건부 완료 이력
+
+> 7-7 종료 시점 기록입니다. [현재 구성 및 검증 문서](README.md)를 참고하세요.
+
 기존 Q1~Q61, 실패 및 수정 이력 유지; 이전 상태는 당시 기록이다. Q62 B(핵심 예외 중심 최소 비용) 확정. 7-7-7 정상 통합 및 EX-04 실제 실행 Pass; 7-7-9 복구 10/10, 최종 승인 11/11 사용자 확인. Scheduling OFF, 임시 Condition 3 및 TEST-7-7-URL 삭제 사용자 확인; 복구 후 재실행 없음. 실제 Make 874/1000 잔여(126 사용). 7-7 추가 AI 호출·자동 저장 0. ISS-013~016 Open 승인. 페이지네이션 및 잔여 예외는 미완료로 명시하고 7-8 진입 승인. Q60 Few-shot v1.0 초기 운영 채택 유지(초기 Zero-shot v1.0으로 되돌리지 않음). 실제 동적 AI 요약/저장/예약/오류 알림/최종 E2E 미완료.
 ## 7-7 실제 구성
 [1] AI타임스 RSS → [2] 집계 → [3] TechCrunch RSS → [4] 집계 → [5] merged_news → [6] Iterator → Filter v1.1 → [7] 집계 → [8] Notion API Call → [9] existing_urls → [10] unique_news → [11] Iterator → Unsaved News Filter v1.0 → [12] 집계 → [13] selected_news.
