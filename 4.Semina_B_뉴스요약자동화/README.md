@@ -40,11 +40,6 @@ AI타임스와 TechCrunch AI의 RSS를 Make로 수집하고, 아직 저장하지
 - [테스트 결과](tests/test-results.md) · [이슈](tests/bug-log.md) · [결정](docs/decision-log.md) · [변경 기록](CHANGELOG.md)
 - [공개용 7-8 증빙](screenshots/06-7-8-integration/README.md) · [예약 실행 및 저장 화면](screenshots/07-scheduled-run/README.md)
 
-<details>
-<summary>7-7까지의 문서 이력과 초기 설계</summary>
-
-
-> 진행 중 — 2026-12-09 기준 (7-5 완료). 최종 제출본 또는 운영 완료본이 아니다.
 
 ## 1. 프로젝트 개요 및 목표
 Codyssey 뉴스 요약 자동화 팀 미션. 국내외 AI·AX·디지털 전환 관련 뉴스를 수집해 한국어 1~3문장으로 요약하고 Notion에 저장하는 노코드 워크플로우를 구축한다. 대상은 본인과 조원이다.
