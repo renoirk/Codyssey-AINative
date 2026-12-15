@@ -108,13 +108,18 @@ flowchart TD
 - [코랩세션리포트](코랩세션리포트.md): 사전 과제 초안, 실제 팀 토론 미실시.
 
 ## 10. 보안 및 한계
-API 키/토큰/개인 이메일은 공개하지 않는다. Notion 링크는 제출 전 보기 권한을 확인한다. 발췌문 허용이 평가상 전문 요구에 부합하는지 확인 필요. API 모델 호출·단위 요약 품질 및 토큰 기반 비용 확인 완료. 실제 전체 동작 및 운영 크레딧 미검증. 이 저장소는 문서 패키지이며 실행 가능한 완성 자동화가 아니다.
+- API 키/토큰/개인 이메일은 공개하지 않는다. Notion 링크는 제출 전 보기 권한을 확인한다. 발췌문 허용이 평가상 전문 요구에 부합하는지 확인 필요. API 모델 호출·단위 요약 품질 및 토큰 기반 비용 확인 완료. 
+
+- 최종 워크플로우 실행 결과 12월 14/15 일 예약된 작업 결과가 success로 나오나 notion에 포스팅된 기사가 없어서 작업 기록을 확인해 보니 OpenAI에서 요약할때 "요약할 핵심 사실이 부족"해서 Tools 25번 노드에서 종료가 된걸 확인 했다. 워크플로우 흐름상 의도대로 작동했으나,  최신 뉴스 한건이 유효하지 않을경우, 2차나 3차 후보 뉴스까지 검증하여 재시도 하도록 워크플로우를 개선  (개선 이미지 아래 참고) 하면 더 효율적으로 작동할거라 기대한다. 이는 한계로 남기고 현단계에서는 실제 개선책 구현은 하지 않는다.
+   <img width="1057" height="430" alt="스크린샷 2026-12-15 오후 3 00 18" src="https://github.com/user-attachments/assets/431c5381-4b1f-4a73-a83d-6368ace58e9f" />
+
 
 ## 11. 문서 구조
 - [설계 문서](docs/README.md), [구현 계획](docs/implementation-plan.md), [의사결정](docs/decision-log.md)
 - [운영 프롬프트 Few-shot v1.0](prompts/summary-prompt-fewshot-v1.0.md), [운영 Instructions 텍스트](prompts/production-instructions.txt), [초기 프롬프트 원본](prompts/summary-prompt-v1.0.md), [JSON Schema](prompts/summary-schema-v1.0.json)
 - tests/: 검증 기록, screenshots/: 중간 증빙, blueprints/: 선택 산출물.
 - [변경 기록](CHANGELOG.md), [제출 체크리스트](docs/submission-checklist.md)
+- 
 
 ## 2026-12-08 설계 변경
 
@@ -135,6 +140,7 @@ CON-T05 HTTP 200, 11개 속성 및 발행 시간 보존, View 표시 확인. 테
 
 ## 2026-12-10 최신 상태 — Q62 / 7-7 조건부 완료
 기존 Q1~Q61, 실패 및 수정 이력 유지; 이전 상태는 당시 기록이다. Q62 B(핵심 예외 중심 최소 비용) 확정. 7-7-7 정상 통합 및 EX-04 실제 실행 Pass; 7-7-9 복구 10/10, 최종 승인 11/11 사용자 확인. Scheduling OFF, 임시 Condition 3 및 TEST-7-7-URL 삭제 사용자 확인; 복구 후 재실행 없음. 실제 Make 874/1000 잔여(126 사용). 7-7 추가 AI 호출·자동 저장 0. ISS-013~016 Open 승인. 페이지네이션 및 잔여 예외는 미완료로 명시하고 7-8 진입 승인. Q60 Few-shot v1.0 초기 운영 채택 유지(초기 Zero-shot v1.0으로 되돌리지 않음). 실제 동적 AI 요약/저장/예약/오류 알림/최종 E2E 미완료.
+
 
 
 </details>
